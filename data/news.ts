@@ -2,6 +2,36 @@ import type {News} from "~/data/types";
 
 const NEWS: News[] = [
     {
+        month: "July",
+        year: "2026",
+        headline: "I will be presenting my work on <a class='link' href='https://www.holodecks.quest/2026speakers/illuminations-using-lightbenders' target='_blank'>Illuminations using LightBenders</a> at the Third International Conference on Holodecks on July 24 at USC."
+    },
+    {
+        month: "July",
+        year: "2026",
+        headline: "I will be a speaker at the SIGGRAPH 2026 Frontiers Workshop on Dronevision, Holodecks, and Spatial Computing Using Swarms of Flying Light Specks on July 23. Check out my talk on <a class='link' href='https://www.flsworkshop.com/speakers/lightbenders%3A-bringing-naked-eye-graphics-to-the-physical-world-via-drone-mounted-led-rods' target='_blank'>LightBenders: Bringing Naked Eye Graphics to the Physical World via Drone Mounted LED Rods</a>."
+    },
+    {
+        month: "July",
+        year: "2026",
+        headline: "I won Second Place in the ACM SIGGRAPH 2026 Student Research Competition for my graduate work on Indoor Drone Visual Effects Using LightBenders!"
+    },
+    {
+        month: "July",
+        year: "2026",
+        headline: "My paper, LightBenders: Authoring and Illuminating Line Drawings, has been accepted to the ACM Multimedia 2026 Main Track."
+    },
+    {
+        month: "June",
+        year: "2026",
+        headline: "My poster, Indoor Drone Visual Effects Using LightBenders, was selected as a semi-finalist for the ACM Student Research Competition (SRC) presented by SIGGRAPH 2026."
+    },
+    {
+        month: "May",
+        year: "2026",
+        headline: "My poster, Indoor Drone Visual Effects Using LightBenders, has been accepted to the SIGGRAPH 2026 Posters program."
+    },
+    {
         month: "Aug",
         year: "2025",
         headline: "I have two papers accepted to ACM Multimedia 2025 and Its workshop on UAVs in Multimedia. <a class='link' href='https://doi.org/10.1145/3746027.3759199' target='_blank'>Reproducibility Companion Paper: Swarical: An Integrated Hierarchical Approach to Localizing Flying Light Specks</a> and <a class='link' href='https://doi.org/10.1145/3728482.3757388' target='_blank'>Illuminating English Letters using a Flying Light Speck</a>."

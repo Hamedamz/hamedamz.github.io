@@ -53,6 +53,11 @@ onUnmounted(() => {
   observer.value?.disconnect()
 })
 
+const visibleNewsCount = ref(5)
+const visibleNews = computed(() => NEWS.slice(0, visibleNewsCount.value))
+const showMoreNews = () => {
+  visibleNewsCount.value += 5
+}
 
 </script>
 
@@ -123,11 +128,20 @@ onUnmounted(() => {
       <h2 class="font-semibold text-3xl mb-16">News</h2>
 
       <NewsItem
-          v-for="(news, i) in NEWS"
+          v-for="(news, i) in visibleNews"
           :key="i"
           :news="news"
           class="mb-8 last:mb-0"
       />
+
+      <div class="text-center mt-8" v-if="visibleNewsCount < NEWS.length">
+        <button
+            @click="showMoreNews"
+            class="text-base transition-colors text-slate-600 border-gray-200 inline-block rounded-full px-6 py-2 bg-slate-100 hover:bg-slate-200"
+        >
+          Show more
+        </button>
+      </div>
     </section>
 
     <section class="relative min-h-half-screen py-11 mt-1">

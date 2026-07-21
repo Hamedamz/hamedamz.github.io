@@ -19,10 +19,14 @@ const HERO = {
             link: "hamed_cv.pdf"
         }
     ],
-    bio: `<p>Hi! I am a PhD student in Computer Science at the University of Southern California. 
-I research localization of UAV swarms at <a class="link" href="https://www.flslab.org/" target="_blank">Flying Light Specks (FLS) Lab</a>
- supervised by <a class="link" href="https://viterbi.usc.edu/directory/faculty/Ghandeharizadeh/Shahram" target="_blank">Shahram Ghandeharizadeh</a>.
- I design decentralized algorithms for drones to create 3D illuminations, and build drone prototypes with lighting and vision capabilities. My research focuses on decentralized localization and tracking for collaborative robots.</p>`
+    bio: `<p>Hi! I am a PhD candidate in Computer Science at the University of Southern California.
+I'm a member of <a class="link" href="https://www.flslab.org/" target="_blank">Flying Light Specks (FLS) Lab</a>
+supervised by Shahram Ghandeharizadeh. My research spans multimedia, computer graphics, robotics, and human-computer interaction, with a focus on Flying Light Specks (FLS): miniature drone swarms as a new display medium.</p></br>
+<p>I research and engineer the full stack of these systems, from decentralized localization algorithms (including SwarMer, Swarical, and Swarzure) to custom drone platforms with lighting and vision capabilities (LightBenders), as well as authoring tools for creating drone-based illuminations.
+</p></br>
+<p>
+My work has been published at venues including ACM Multimedia and SIGGRAPH, where my poster Indoor Drone Visual Effects Using LightBenders received 2nd Place in the SIGGRAPH 2026 Student Research Competition. I expect to complete my Ph.D. in late 2026</p>
+`
 }
 
 export default HERO;

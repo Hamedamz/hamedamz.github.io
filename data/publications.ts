@@ -2,6 +2,58 @@ import type {Publication} from "~/data/types";
 
 const PUBLICATIONS: Publication[] = [
     {
+        title: "LightBenders: Authoring and Illuminating Line Drawings",
+        authors: ["Hamed Alimohammadzadeh", "Shahram Ghandeharizadeh"],
+        summary: "We present LightBenders and an end-to-end architecture for authoring, representing, and illuminating line drawings using a swarm of LightBenders. A LightBender is a drone with a two-segment actuated rod, each carrying an array of individually controllable RGB LEDs. The architecture provides two authoring tools, a Blender add-on and LB-Author, that spatially stagger LightBenders to prevent downwash-induced flickering. An IRB-approved user study (n = 21) shows that the system's maximum misalignment of 10.1 mm is perceptually acceptable, with a median quality rating of 8/10.",
+        publisher: "ACM Multimedia",
+        year: "2026",
+        resources: [
+            {
+                name: "code",
+                link: "https://github.com/flslab/lightbender"
+            },
+            {
+                name: "video",
+                link: "https://youtu.be/j4nlgD3iAyM"
+            },
+            {
+                name: "video",
+                link: "https://youtu.be/s5C3R3Mw3ic"
+            },
+            {
+                name: "video",
+                link: "https://youtu.be/VzvMgBislcA"
+            },
+            {
+                name: "video",
+                link: "https://youtu.be/DhsHoG3VMiQ"
+            }
+        ],
+        video: "/videos/mm_2026.mp4"
+    },
+    {
+        title: "Indoor Drone Visual Effects Using LightBenders",
+        authors: ["Hamed Alimohammadzadeh", "Shahram Ghandeharizadeh"],
+        summary: "This paper presents seven visual effects for illuminations using a swarm of LightBenders, where each drone uses an actuated LED rod as its lighting primitive. Per-LED color and brightness, rod segment angles, and 3D position are configurable and can be synchronized across the swarm to create dynamic effects. We implement these effects in a Blender add-on, enabling artists to design, visualize, and edit visual effects for arbitrary words and line drawings before illuminating them with LightBenders.",
+        publisher: "SIGGRAPH Posters",
+        year: "2026",
+        resources: [
+            {
+                name: "paper",
+                link: "https://dl.acm.org/doi/10.1145/3799825.3818746"
+            },
+            {
+                name: "code",
+                link: "https://github.com/flslab/lightbender"
+            },
+            {
+                name: "video",
+                link: "https://youtu.be/jwrJeGCwS_M"
+            }
+        ],
+        video: "/videos/siggraph_2026.mp4"
+    },
+    {
         title: "Reproducibility Companion Paper: Swarical: An Integrated Hierarchical Approach to Localizing Flying Light Specks",
         authors: ["Hamed Alimohammadzadeh", "Shahram Ghandeharizadeh", "Federico Cunico", "Joshua Springer"],
         summary: "This companion paper provides artifacts and instructions on replicating the experiments in the ACM Multimedia 2024 paper entitled \"Swarical: An Integrated Hierarchical Approach to Localizing Flying Light Specks.\" Swarm-based hierarchical, Swarical, is a localization technique that enables miniature drones, Flying Light Specks (FLSs), to accurately and efficiently localize and illuminate complex 2D and 3D shapes.",

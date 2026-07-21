@@ -10,7 +10,8 @@ export type Publication = {
     publisher: string;
     year: string;
     resources: PublicationResource[];
-    image: string;
+    image?: string;
+    video?: string;
 }
 
 export type News = {

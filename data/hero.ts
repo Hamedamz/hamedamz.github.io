@@ -25,7 +25,7 @@ supervised by Shahram Ghandeharizadeh. My research spans multimedia, computer gr
 <p>I research and engineer the full stack of these systems, from decentralized localization algorithms (including SwarMer, Swarical, and Swarzure) to custom drone platforms with lighting and vision capabilities (LightBenders), as well as authoring tools for creating drone-based illuminations.
 </p></br>
 <p>
-My work has been published at venues including ACM Multimedia and SIGGRAPH, where my poster Indoor Drone Visual Effects Using LightBenders received 2nd Place in the SIGGRAPH 2026 Student Research Competition. I expect to complete my Ph.D. in late 2026.</p>
+My work has been published at venues including ACM Multimedia and SIGGRAPH, where my poster Indoor Drone Visual Effects Using LightBenders received 2nd Place in the SIGGRAPH 2026 Student Research Competition. I defended my Ph.D. in December 2026 and will graduate in May 2027.</p>
 `
 }
 

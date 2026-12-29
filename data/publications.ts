@@ -296,7 +296,7 @@ const PUBLICATIONS: Publication[] = [
         image: "images/illumination_data_model.png"
     },
     {
-        title: "An Evaluation of Three Distance Measurement Sensors for Flying Light Specks",
+        title: "An Evaluation of Three Distance Measurement Technologies for Flying Light Specks",
         authors: ["Trung Phan", "Hamed Alimohammadzadeh", "Heather Culbertson", "Shahram Ghandeharizadeh"],
         summary: "This study evaluates the accuracy of three different types sensors to measure distance using IR, ultrasonic, and UWB. We envision the possible use of these sensors to localize swarms of flying light specks (FLSs) to illuminate objects.",
         publisher: "Intelligent Metaverse Technologies and Applications (iMETA)",
@@ -311,7 +311,7 @@ const PUBLICATIONS: Publication[] = [
     },
     {
         title: "Towards a Stable 3D Physical Human-Drone Interaction",
-        authors: ["Yang Chen", "Hamed Alimohammadzadeh", "Heather Culbertson", "Shahram Ghandeharizadeh"],
+        authors: ["Yang Chen", "Hamed Alimohammadzadeh", "Shahram Ghandeharizadeh", "Heather Culbertson"],
         summary: "Key requirements of physical human-drone interactions are that the system is stable, safe, and expressive. In this paper, we present the lessons learned from our prior work and discuss implications advancements and limitations of different controllers for physical human-drone interaction.",
         publisher: "Holodecks",
         year: "2023",

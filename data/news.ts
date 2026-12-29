@@ -2,6 +2,14 @@ import type {News} from "~/data/types";
 
 const NEWS: News[] = [
     {
+        month: "December",
+        year: "2026",
+        headline: "I defended my PhD dissertation on localization and illumination with swarms of Flying Light Specks at USC. Thanks to my committee members: " +
+            "<a class='link' href='https://viterbi.usc.edu/directory/faculty/Ghandeharizadeh/Shahram' target='_blank'>Shahram Ghandeharizadeh</a>, " +
+            "<a class='link' href='https://viterbi.usc.edu/directory/faculty/Biyik/Erdem' target='_blank'>Erdem Bıyık</a>, and " +
+            "<a class='link' href='https://viterbi.usc.edu/directory/faculty/Willner/Alan' target='_blank'>Alan E. Willner</a>."
+    },
+    {
         month: "July",
         year: "2026",
         headline: "I will be presenting my work on <a class='link' href='https://www.holodecks.quest/2026speakers/illuminations-using-lightbenders' target='_blank'>Illuminations using LightBenders</a> at the Third International Conference on Holodecks on July 24 at USC."

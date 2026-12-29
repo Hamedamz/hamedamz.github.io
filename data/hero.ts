@@ -1,6 +1,6 @@
 const HERO = {
     my_name: "Hamed Alimohammadzadeh",
-    photo: "images/photo4.png",
+    photo: "images/photo5.jpg",
     profiles: [
         {
             name: "github",
